@@ -22,7 +22,7 @@ A simple turn-based text RPG written in Python where a hero fights a sequence of
 Run the game from the terminal:
 
 ```bash
-python "игра).py"
+python "Dungeon Gauntlet CLI.py"
 
 
 Текущий рекорд: 0
